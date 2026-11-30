@@ -19,7 +19,7 @@ The original designer and source project are credited. Check the original projec
 | Path | Contents |
 |---|---|
 | `BOM.csv` | Master checklist and provisional parts subtotal |
-| `BOM/Printing-Cost.csv` | Separate slicer worksheet; not included in the master subtotal |
+| `BOM/Printing-Cost.csv` | Filament and electricity rate worksheet; project consumption awaits slicer output |
 | `Documentation/AUDIT-REPORT.md` | Source, quantity, cost and evidence audit |
 | `CAD/` | CAD models and exports |
 | `Images/` | Design references and build photos |
@@ -33,7 +33,7 @@ The CAD folder contains `MY-CoreXY.zip` and `MY-CoreXY-Full-Assembly.zip`; it do
 *Reference image only; not a photograph of a completed build.*
 
 ## Materials and printed parts
-The BOM lists filament as a required material for printed components, but deliberately leaves its quantity and price blank until the exact printed-part set and slicer estimates are confirmed. No filament price or printing-cost amount is included in the current parts subtotal.
+The BOM lists filament as a required material for printed components. `BOM/Printing-Cost.csv` records reference rates of $8.62/kg for PLA, $10.78/kg for PETG, and $0.0583/kWh for electricity. These are rate assumptions, not the printer's actual printing cost. Exact filament grams and print hours must come from slicing the confirmed STL files; until then, no fabricated total is added to the project budget.
 
 Potential material choices such as PLA and PETG must be checked against each part's temperature and mechanical requirements. Do not assume every printed component can use the same material.
 
@@ -53,7 +53,7 @@ The master BOM includes unpriced checklist rows where quantities or compatibilit
 
 The current master BOM subtotal is **$755.43 USD** (approximately **₹70,013** using the repository's stated reference conversion of 1 USD = ₹92.68). This subtotal excludes filament cost and all printing electricity/labour because the filament row is intentionally unpriced. It retains a **$24.01 unitemized reconciliation allowance** from the earlier user-provided target; that allowance is not a verified component quote. Some broad category allowances may overlap with separately priced parts, and many checklist rows remain unpriced. Treat this as a provisional planning figure, not a purchase-ready quote or complete project cost.
 
-The separate `BOM/Printing-Cost.csv` worksheet is not included in this subtotal. Do not add its estimates until the printed-part list and slicer outputs have been checked and reconciled.
+The separate `BOM/Printing-Cost.csv` worksheet is not included in this subtotal. It contains reference rates only; actual printing cost remains uncalculated until the confirmed printed-part set is sliced and filament use and print hours are entered.
 
 ## Safety
 Mains-powered equipment, heaters and moving machinery can cause injury or fire if assembled incorrectly. Electrical design, fusing, grounding, enclosure and testing must be reviewed by a qualified adult. Do not operate the printer unattended during early testing.
