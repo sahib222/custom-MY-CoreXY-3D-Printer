@@ -1,0 +1,5 @@
+Item,Material / basis,Quantity,Filament used (g),Waste factor,Filament rate (USD/kg),Material cost (USD),Print time (h),Average printer power (W),Electricity rate (USD/kWh),Electricity cost (USD),Total printing cost (USD),Status / notes
+PLA reference rate,PLA 1 kg spool,1 kg,,1.10,8.62,,,,,,Reference rate only; not a confirmed quantity or project total
+PETG reference rate,PETG 1 kg spool,1 kg,,1.10,10.78,,,,,,Reference rate only; not a confirmed quantity or project total
+Electricity reference rate,Punjab domestic tariff up to 300 kWh/month,1 kWh,,,,,,,0.0583,,,₹5.40/kWh converted at ₹92.66/USD; tariff slab and taxes may vary
+PROJECT PRINT TOTAL,All printed parts,,,,,,,,,,,Enter slicer filament grams and print hours for each actual part before calculating; do not treat reference spool prices as project consumption
